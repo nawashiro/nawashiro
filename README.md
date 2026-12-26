@@ -53,4 +53,6 @@
 
 メールください。
 
+指紋 `4141 6DA6 C645 A862`
+
 [PGP公開鍵](https://nawashiro.dev/openpgp_publickey.asc)
