@@ -7,7 +7,7 @@
 
 私は分散SNSとソーシャルVRが好きな一般人です。
 
-最近はTypeScriptとReactでSNSのクライアントづくりに取り組んでいます。
+東京都より都知事杯オープンデータハッカソン2025行政課題解決賞をいただきました。
 
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=nawashiro)](https://github.com/nawashiro/github-readme-stats)
 
@@ -51,6 +51,6 @@
 
 ## 連絡先
 
-以下は私の個人サイトです。各種SNSへのリンクなどがあります。
+メールください。
 
-<https://nawashiro.dev/>
+[PGP公開鍵](https://nawashiro.dev/openpgp_publickey.asc)
